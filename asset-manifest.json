@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/chroniger-github-app/static/css/main.78db060c.css",
+    "main.js": "/chroniger-github-app/static/js/main.72cb9030.js",
+    "static/js/453.555c2c88.chunk.js": "/chroniger-github-app/static/js/453.555c2c88.chunk.js",
+    "index.html": "/chroniger-github-app/index.html",
+    "main.78db060c.css.map": "/chroniger-github-app/static/css/main.78db060c.css.map",
+    "main.72cb9030.js.map": "/chroniger-github-app/static/js/main.72cb9030.js.map",
+    "453.555c2c88.chunk.js.map": "/chroniger-github-app/static/js/453.555c2c88.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.78db060c.css",
+    "static/js/main.72cb9030.js"
+  ]
+}
